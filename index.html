@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Азбука · the Russian alphabet</title>
+<meta name="description" content="Learn the 33 letters of the Russian alphabet: sounds, words, audio and games.">
+<meta name="theme-color" content="#0b1957">
+<meta name="color-scheme" content="dark">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Азбука">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="aurora" aria-hidden="true"><i></i><i></i><i></i></div>
+<canvas id="sky" aria-hidden="true"></canvas>
+
+<main class="app">
+  <header class="head">
+    <div class="eyebrow"><span>Русский алфавит · 33</span><span class="moon" aria-hidden="true"></span></div>
+    <h1 class="title">Азбука<span class="spark" aria-hidden="true">✦</span></h1>
+    <p class="sub">The 33 letters of the Russian alphabet. Tap a letter to hear it and meet its words, then light its star in the sky.</p>
+
+    <figure class="map">
+      <svg id="map" viewBox="0 0 300 236" role="img" aria-label="Your letter constellation"></svg>
+      <figcaption class="stats">
+        <span class="pill" id="stat-learned">0 of 33 learned</span>
+        <span class="pill gold" id="stat-best">★ best 0 / 10</span>
+      </figcaption>
+    </figure>
+    <div class="install" id="install" hidden></div>
+  </header>
+
+  <div class="body">
+    <section id="groups" aria-label="Letters"></section>
+
+    <section class="sec" id="practice-sec">
+      <h3 class="sec-h">Practice</h3>
+      <div class="modes" id="modes" role="tablist">
+        <button class="mode on" data-mode="hear" role="tab">Hear it</button>
+        <button class="mode" data-mode="sound" role="tab">Sound it</button>
+        <button class="mode" data-mode="read" role="tab">Read it</button>
+      </div>
+      <div class="game" id="game"></div>
+    </section>
+    <p class="foot" id="foot"></p>
+  </div>
+</main>
+
+<section class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="letter-title" hidden>
+  <div class="sheet-in" id="sheet-in"></div>
+</section>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<canvas id="fx" aria-hidden="true"></canvas>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
